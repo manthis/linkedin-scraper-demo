@@ -1,0 +1,22 @@
+{
+  "name": "linkedin-scraper-demo",
+  "version": "1.0.0",
+  "description": "LinkedIn profile scraper using Playwright with human-like behavior",
+  "main": "scraper.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "start": "node scraper.js"
+  },
+  "keywords": [
+    "linkedin",
+    "scraper",
+    "playwright",
+    "automation"
+  ],
+  "author": "manthis",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.41.0"
+  }
+}

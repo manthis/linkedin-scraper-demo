@@ -1,0 +1,6 @@
+node_modules/
+profile-data.json
+error-screenshot.png
+.env
+*.log
+.DS_Store
